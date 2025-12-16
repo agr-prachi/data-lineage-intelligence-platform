@@ -1,4 +1,4 @@
-from models.lineage import AIImpactResult
+from models.lineage_model import AIImpactResult
 
 def safe_fallback(ctx) -> AIImpactResult:
     return AIImpactResult(

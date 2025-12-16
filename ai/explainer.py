@@ -1,6 +1,6 @@
 import os
 from openai import OpenAI
-from models.lineage import AIImpactResult
+from models.lineage_model import AIImpactResult
 from ai.prompts import SYSTEM_PROMPT, build_impact_prompt
 from ai.safety import safe_fallback
 

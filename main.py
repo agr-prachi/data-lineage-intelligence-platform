@@ -1,6 +1,6 @@
 import os
 from pathlib import Path
-from models.lineage import ImpactAnalysisContext
+from models.lineage_model import ImpactAnalysisContext
 from parser.lineage_builder import build_lineage
 from graph.builder import build_nx_graph
 from graph.traversal import get_upstream_nodes, get_downstream_nodes

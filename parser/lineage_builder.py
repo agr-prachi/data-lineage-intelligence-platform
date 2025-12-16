@@ -62,7 +62,7 @@ def extract_select_mappings(ast, target_table: str):
     - columns: dict[target_column -> ColumnNode]
     - edges: list[LineageEdge]
     """
-    from models.lineage import ColumnNode, LineageEdge, EdgeType
+    from models.lineage_model import ColumnNode, LineageEdge, EdgeType
 
     columns = {}
     edges = []
@@ -100,7 +100,7 @@ def extract_select_mappings(ast, target_table: str):
 
 
 def build_lineage(sql_text: str, file_path: str):
-    from models.lineage import TableNode, LineageGraph
+    from models.lineage_model import TableNode, LineageGraph
 
     ast = parse_sql(sql_text)
     target_table = get_target_table(file_path)

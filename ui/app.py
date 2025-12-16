@@ -1,3 +1,4 @@
+# streamlit run ui/app.py
 import sys
 from pathlib import Path
 
@@ -11,10 +12,7 @@ from graph.traversal import get_upstream_nodes, get_downstream_nodes
 from semantic.embedder import ColumnEmbedder
 from semantic.matcher import compute_semantic_matches
 from ai.explainer import explain_impact
-from models.lineage import ImpactAnalysisContext
-
-import os
-st.write("Project root:", PROJECT_ROOT)
+from models.lineage_model import ImpactAnalysisContext
 
 st.sidebar.header("SQL Input")
 

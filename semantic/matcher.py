@@ -1,5 +1,5 @@
 from sklearn.metrics.pairwise import cosine_similarity
-from models.lineage import SemanticMatch
+from models.lineage_model import SemanticMatch
 
 
 def normalize_column_name(column_full_name: str) -> str:

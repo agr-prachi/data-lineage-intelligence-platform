@@ -1,5 +1,5 @@
 import networkx as nx
-from models.lineage import LineageGraph, NodeType
+from models.lineage_model import LineageGraph, NodeType
 
 
 def build_nx_graph(lineage: LineageGraph) -> nx.DiGraph:
